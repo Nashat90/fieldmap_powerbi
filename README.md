@@ -58,14 +58,6 @@ Power BI binds one table per visual. Combine separate tables with Power Query **
 - **Features card:** show or hide features, polygon fill (Solid, Hatch, Outline only), fill opacity, line width, line style, point shape and size, default colour, feature name labels, label size.
 - **Contours, Wells, Tops, Layout, Legend, Map size:** unchanged from the original visual.
 
-## Building
-
-```bash
-npm install
-npx pbiviz package
-```
-
-Copy `src/visual.ts`, `src/settings.ts` and `capabilities.json` over the matching files in the original project before building.
 
 ## Limitations
 
@@ -75,9 +67,3 @@ Copy `src/visual.ts`, `src/settings.ts` and `capabilities.json` over the matchin
 - Each vertex is one row, so large feature sets can hit Power BI's row limit.
 - The per-type format cards (one card for each detected type) are not built yet.
 - Feature layers are not tested in Power BI Desktop yet. Only the TypeScript build and the parser were checked.
-
-## Status
-
-- Type check passes (`tsc --noEmit`).
-- The feature parser was tested against sample data, including blank and invalid values for `Shapesize` and `Shapecolor`.
-- Not yet tested: rendering in Power BI Desktop, and the empty-state message.
