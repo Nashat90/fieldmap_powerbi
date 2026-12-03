@@ -6,6 +6,10 @@ A Power BI custom visual that draws interpolated formation-top contours from wel
 
 > Power BI custom visual: contour map of well tops with features (faults, pipelines, facilities, pads, no-go zones) driven from table data.
 
+## Screenshot
+
+![Field Mapper contour map with features](screen.png)
+
 ## Features
 
 - **Contour maps** from well values (`Z`), interpolated with inverse distance weighting and drawn as filled contours with a colour ramp.
